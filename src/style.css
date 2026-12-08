@@ -41,3 +41,5 @@ body.modal-visible{overflow:hidden}.join-modal{position:fixed;inset:0;z-index:60
 /* Keep Sujit and Nihal visibly placed on opposite sides of Anshu’s right branch. */
 .nested-right .nested-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:8px}.nested-slot{min-width:0}.nested-slot>small{display:block;margin:0 0 5px;color:#62718b;font-size:7px;font-weight:800;letter-spacing:.06em}.nested-slot>.nested-member{min-width:0}
 @media(max-width:600px){.nested-right .nested-list{grid-template-columns:minmax(0,1fr)}}
+
+.sujit-placements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:start;width:100%}.sujit-placements>div{min-width:0}.sujit-placements>div>small{display:block;margin:0 0 4px;color:#62718b;font-size:7px;font-weight:800;letter-spacing:.05em}.sujit-placements .nested-member>.team-node{padding:7px 4px;gap:3px}.sujit-placements .team-node .node-info b{font-size:7px}.sujit-placements .team-node .node-info small{font-size:7px}.sujit-placements .team-node .status-pill{display:none}.sujit-placements .nested-member>.grandchildren{margin-left:4px;padding-left:5px}
