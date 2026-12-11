@@ -47,3 +47,9 @@ body.modal-visible{overflow:hidden}.join-modal{position:fixed;inset:0;z-index:60
 .nested-branches{grid-template-columns:minmax(0,1fr)}
 .nested-member>.team-node .node-info b{overflow-wrap:normal;word-break:normal}
 .nested-member>.team-node .node-info small{white-space:normal;overflow-wrap:normal}
+/* Binary team admin ID status and additional highlighted admin. */
+.tree-root-wrap{gap:12px;align-items:flex-start;flex-wrap:wrap}.tree-root-wrap:after{left:50%;transform:translateX(-50%)}
+.node-title{display:flex;align-items:center;gap:7px;min-width:0}.node-title b{white-space:nowrap}.id-rejected{display:inline-flex;align-items:center;white-space:nowrap;background:#fde8e8;color:#a51e2b;border:1px solid #f4b9bd;padding:3px 6px;font:800 8px/1.2 var(--sans);letter-spacing:.04em}
+.team-root .id-rejected{background:#fff0d1;border-color:#ffd47a;color:#7b1f24}
+.admin-highlight{background:#07132f;border-color:#07132f;box-shadow:inset 0 0 0 2px #ffc928,0 8px 20px #061b4930}.admin-highlight .node-info b{color:#fff}.admin-highlight .node-info small{color:#d0dbef}.admin-highlight .status-pill{background:#ffffff20;color:#ffc928}
+@media(max-width:600px){.tree-root-wrap{gap:8px}.tree-root-wrap>.team-node{flex:1 1 220px;min-width:0}.node-title{flex-wrap:wrap;gap:4px}.node-title b{white-space:normal}}
